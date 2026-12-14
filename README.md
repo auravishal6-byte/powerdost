@@ -13,7 +13,9 @@ APK download: GitHub Releases me `PowerDost-1.0.apk` (ya jo latest ho).
 | Purane | 10 / 30 / 60 din se jo app khula nahi | `UsageStatsManager` + launcher list |
 | Safai | cache folders, `.log`/`.tmp` files, khali folders dhoondh ke saaf karna | `Environment` + file system (All files access chahiye) |
 | Suraksha | SMS, call log, accessibility, device admin, overlay, install-apps permission wale apps | `PackageManager`, `AccessibilityManager`, `DevicePolicyManager` |
-| Alerts | charger laga hone par 80% pe yaad dilana, 20% pe low alert | `JobScheduler` (sirf charging me chalta hai) |
+| Alerts | charger laga hone par 80% pe yaad dilana, 20% pe low alert, live "45% -> 80% tak 32 min" | `JobScheduler` (sirf charging me chalta hai) |
+| Widget | home screen pe battery %, temperature, time to full | `AppWidgetProvider` |
+| Trend | pichhle 7 din ka drain per day, charging comparison, safai ka record | local history (SharedPreferences) |
 
 ## Ye app kya NAHI karta
 
