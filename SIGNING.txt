@@ -1,0 +1,10 @@
+Power Dost — signing info (keep this, needed for updates)
+
+keystore file : keystore.jks
+store password: powerdost2026
+key alias     : powerdost
+key password  : powerdost2026
+certificate SHA-256: 810dcc08a838c2dcbef1a38c00f49cd9ff707b6a603445e5b48255791d2ebb42
+
+Same key = the next APK installs straight over this one. A different key = Android
+refuses to update, and the old app has to be uninstalled first.
